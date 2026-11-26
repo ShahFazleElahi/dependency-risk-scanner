@@ -1,0 +1,13 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "synthetic-package": {
+      "severity": "high",
+      "isDirect": true,
+      "range": "<2.0.0",
+      "fixAvailable": {
+        "isSemVerMajor": true
+      }
+    }
+  }
+}
